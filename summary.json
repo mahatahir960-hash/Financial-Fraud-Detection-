@@ -1,0 +1,35 @@
+{
+  "row_count": 100,
+  "numeric_summary": {
+    "amount": {
+      "mean": 1397.5208999999998,
+      "min": 17.58,
+      "max": 2994.67
+    },
+    "txns_1h": {
+      "mean": 7.86,
+      "min": 1.0,
+      "max": 14.0
+    },
+    "country_mismatch": {
+      "mean": 0.56,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "device_mismatch": {
+      "mean": 0.53,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "account_age_days": {
+      "mean": 750.56,
+      "min": 11.0,
+      "max": 1489.0
+    },
+    "fraud_score": {
+      "mean": 0.4991092328571428,
+      "min": 0.05350128571428571,
+      "max": 0.892224857142857
+    }
+  }
+}

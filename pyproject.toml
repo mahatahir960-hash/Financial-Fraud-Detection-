@@ -1,0 +1,9 @@
+[project]
+name = "transaction-fraud-detection"
+version = "0.2.0"
+requires-python = ">=3.10"
+description = "Transaction Fraud Detection portfolio project using synthetic data"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
