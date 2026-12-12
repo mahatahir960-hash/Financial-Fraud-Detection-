@@ -1,6 +1,6 @@
-# transaction-fraud-detection
+# financial-fraud-detection
 
-Train and evaluate a transaction fraud classifier.
+Train and evaluate a financialfraud classifier.
 
 ## What it demonstrates
 A focused, runnable proof of concept aligned with data science, analytics, and model governance. Uses **synthetic data only**; no employer data, private datasets, or claims of production deployment.
